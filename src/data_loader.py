@@ -1,10 +1,12 @@
 import re
 import pandas as pd
 from sklearn.model_selection import train_test_split
+
 def clean_text(text):
     text=re.sub(r"<.*?>"," ",text)
     text=re.sub(r"\s+"," ",text)
     return text.strip()
+
 def load_splits(file_path="data/IMDB Dataset.csv"):
     data=pd.read_csv(file_path)
     data=data.drop_duplicates()
