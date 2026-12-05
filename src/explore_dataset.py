@@ -46,3 +46,10 @@ train_df, test_df = load_splits()
 print(len(train_df), len(test_df))
 print(train_df.index[:5])
 
+print(train_df["review"].str.contains("not good", case=False).sum())
+print(train_df["review"].str.contains("not bad", case=False).sum())
+
+subset = train_df[train_df["review"].str.contains("not bad", case=False)]
+print(len(subset), subset["label"].mean())
+subset_g = train_df[train_df["review"].str.contains("not good", case=False)]
+print(len(subset_g), subset_g["label"].mean())

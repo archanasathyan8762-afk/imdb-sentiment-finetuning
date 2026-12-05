@@ -18,3 +18,4 @@ def load_splits(file_path="data/IMDB Dataset.csv"):
     train_df=train_df.reset_index(drop=True)
     test_df=test_df.reset_index(drop=True)
     return train_df,test_df
+

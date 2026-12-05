@@ -61,13 +61,27 @@ errors["predicted_label"]=predict[filter]
 errors=errors.reset_index(drop=True)
 test_df["is_wrong"]=predict!=test_df["label"]
 under_100=test_df[test_df['word_count']<=100]
+between_300=test_df[
+    (test_df['word_count']>100) &
+    (test_df['word_count']<300)
+    ]
 over_300=test_df[test_df['word_count']>=300]
-print(len(under_100),under_100["is_wrong"].mean()*100)
-print(len(over_300),over_300["is_wrong"].mean()*100)
-
+print("short review",len(under_100),under_100["is_wrong"].mean()*100)
+print("long review",len(over_300),over_300["is_wrong"].mean()*100)
+print("medium review",len(between_300),between_300["is_wrong"].mean()*100)
+#tfidf metrics
 results={"Model_Name:":"TF-IDF + Logistic Regression","Accuracy":acc,"F1":f1,"Train_time_s":elapsed_time_fit+elapsed_time,"ms_per_review":per_review,"size_mb":size_mb}
 with open("results/tfidf_metrics.json", "w") as f:
     json.dump(results, f, indent=2)
+
+#distilbert metrics
+results={"Model:":"DistilBERT Fine-tuned, 2 epochs, max_length=512","accuracy:":0.9387,"F1:":0.9379,"Train_time_s:":2232,"train_hardware": "2x Tesla T4 on Kaggle, fp16","ms_per_review:":363,
+         "speed_note:":"CPU, 200-review sample, batch size 8","size_mb:":267.83}
+with open("results/distilbert_metrics.json","w") as f:
+    json.dump(results,f,indent=2)
+
+print(test_df["review"][0][:100])
+print(test_df["label"][:10].tolist())
 #testing reviews
 """
 test_reviews = [

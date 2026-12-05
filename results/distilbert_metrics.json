@@ -1,0 +1,10 @@
+{
+  "Model:": "DistilBERT Fine-tuned, 2 epochs, max_length=512",
+  "accuracy:": 0.9387,
+  "F1:": 0.9379,
+  "Train_time_s:": 2232,
+  "train_hardware": "2x Tesla T4 on Kaggle, fp16",
+  "ms_per_review:": 363,
+  "speed_note:": "CPU, 200-review sample, batch size 8",
+  "size_mb:": 267.83
+}
