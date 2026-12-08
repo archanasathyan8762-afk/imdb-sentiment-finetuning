@@ -7,7 +7,7 @@ That accuracy has a cost DistilBERT is about 268 MB against 0.92 MB and about 36
 ## Results
 
 | Model | Accuracy | F1 Score | Model Size | Speed on CPU(per review) |
-|---|---|---|---|
+|---|---|---|---|---|
 | TF-IDF + Logistic Regression | 0.9046 | 0.9062 | ~0.92 MB | under 1 ms |
 | Fine-tuned DistilBERT | 0.9378 | 0.9379 | ~268 MB | ~363 ms |
 
