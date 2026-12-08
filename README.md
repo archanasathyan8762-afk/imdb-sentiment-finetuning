@@ -17,9 +17,9 @@ DistilBERT made about 35.7% fewer mistakes(roughly 946 errors down to about 617 
 
 ## The Trade-off
 
-- **Accuracy:**DistilBERT wins. It reads whole sentences in context, so it handles "not good" and sarcasm better.
-- **Size:**TF-IDF is about 290X smaller.
-- **Speed:**TF-IDF is practically instant,while Distilbert takes a few hundred ms per review on a CPU.
+- **Accuracy:** DistilBERT wins. It reads whole sentences in context, so it handles "not good" and sarcasm better.
+- **Size:** TF-IDF is about 290X smaller.
+- **Speed:** TF-IDF is practically instant,while Distilbert takes a few hundred ms per review on a CPU.
 
 **Takeaway:** the better model is not always the right model. For a small app on a cheap server, TF-IDF is a strong, fast choice. When every mistake is costly and you have the compute, DistilBERT is worth it.
 
