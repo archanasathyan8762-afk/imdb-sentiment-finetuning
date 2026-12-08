@@ -77,6 +77,6 @@ Python, scikit-learn, Hugging Face Transformers, pytorch, kaggle(GPU)
 
 ## What i learned
 
--Understood the basic working of fine tuning using a baseline model
--How to fine-tune a pre-trained transformer on a custom dataset
--About the model size and speed which adds on to the accuracy in real projects
+- Understood the basic working of fine tuning using a baseline model
+- How to fine-tune a pre-trained transformer on a custom dataset
+- About the model size and speed which adds on to the accuracy in real projects
