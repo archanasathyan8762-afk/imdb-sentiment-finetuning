@@ -75,8 +75,19 @@ pip install -r requirements.txt
 
 Python, scikit-learn, Hugging Face Transformers, pytorch, kaggle(GPU)
 
+## Limitations
+
+- The reviews are cut at 512 tokens, and about 13% of test reviews are longer.
+- Both models misjudge "not bad", and the training data labels 64% of reviews containing it as negative.
+- The negation test used five sentences, so it shows a weakness but doesn't measure how often it happens.
+
 ## What i learned
 
 - Understood about the negations affecting the accuracy and discovering duplicates,HTML tags in the data.
 - How to fine-tune a pre-trained transformer on a custom dataset
 - About the model size and speed which adds on to the accuracy in real projects
+
+## Author
+
+Archana Kishna
+BCA Student
